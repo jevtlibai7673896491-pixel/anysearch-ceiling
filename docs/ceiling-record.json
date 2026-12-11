@@ -1,0 +1,62 @@
+{
+  "task": "把 anysearch-integrated 升级为检索取证天花板版，并用「福州2027年度城乡居民医保」真实任务做 v0/v2 对照",
+  "class": "retrieval",
+  "v0": {
+    "一手源密度": 3,
+    "矛盾暴露": 2,
+    "口径清晰": 3,
+    "覆盖边界": 1,
+    "可复核性": 2
+  },
+  "dimensions": {
+    "一手源密度": 4,
+    "矛盾暴露": 5,
+    "口径清晰": 4,
+    "覆盖边界": 4,
+    "可复核性": 4
+  },
+  "witnesses": [
+    {
+      "name": "路透社 737 MAX 调查报道（2019–2020）",
+      "source": "Reuters investigates, Boeing 737 MAX coverage",
+      "mechanism": "把厂商声明与内部邮件并排对质，每个关键数字给文件级出处"
+    },
+    {
+      "name": "Bellingcat 开源调查",
+      "source": "bellingcat.com/resources",
+      "mechanism": "公开「我们如何知道」的每一步，并明写无法确认的空白"
+    },
+    {
+      "name": "上市公司年报「风险因素」章节",
+      "source": "A股年报准则与招股书",
+      "mechanism": "主动把能推翻自己叙事的口径差异写进正文，而不是藏在脚注"
+    }
+  ],
+  "obvious_version": "搜1–3条query，取前5条摘要，回答「个人缴费450元，集中缴费期2026年10月至12月，12月31日截止，逾期60天等待期」，文末列一串来源链接",
+  "signature": "反证三行：每个深度答案末尾写「反证：<专门证伪的query> → <结果>；因此：<改了什么>；没查到：<三类空白>」。删掉它，读者就失去相信这份答案的理由",
+  "tests": {
+    "swap": true,
+    "delete": true,
+    "screenshot": true,
+    "frown": true,
+    "blind": "win",
+    "retell": true
+  },
+  "generic_sentences": 0,
+  "adversary": {
+    "weakest": "福州市2027年度延长缴费期的正式文件未找到，报告只能写「省级口径2027年1–2月」，不能写「福州一定延到2月」",
+    "resolution": "保留并写入「没查到」第1条；一句话判断限定为「省级延长」，并提示以福州市医保局公告为准"
+  },
+  "deleted_ratio": 0.61,
+  "deleted_basis": "来源清单从28条压到11条（删61%），另删除2条重复结论与无来源过渡句；最终报告只列被引用来源",
+  "rounds": 4,
+  "verdict": "pass",
+  "blind_protocol": "v0 与 v2 去标题、去检索元信息、去来源清单后并排为 A/B；四项判据 B 全胜（4:0）。由同一模型执行，外部评委缺失，已写入未解决项",
+  "v0_report": "demo-v0/out/report.md",
+  "v2_report": "demo-v2/out/report.md",
+  "v0_work": "demo-v0/work",
+  "v2_work": "demo-v2/work",
+  "skill_dir": "anysearch-ceiling",
+  "ceiling_ledger": "demo-v2/out/ceiling.md",
+  "blind_test": "demo-v2/out/blind-test.md"
+}

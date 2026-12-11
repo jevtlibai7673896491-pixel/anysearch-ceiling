@@ -1,0 +1,64 @@
+{
+  "_note": "路由关键词表：domain -> 子域 -> 触发词。前缀 ! 表示强触发词（单独命中即可走垂直检索）；其余为弱触发词，同一子域命中 2 个以上才走垂直。同一意图出现多个同分候选时走 hybrid。",
+  "finance": {
+    "finance.quote": ["!股价", "!行情", "市值", "报价", "涨跌", "!stock price", "quote", "market cap", "share price"],
+    "finance.fundamental": ["!财报", "营收", "净利润", "估值", "评级", "持仓", "earnings", "balance sheet", "valuation", "10-K"],
+    "finance.news": ["公告", "研报", "并购", "增持", "停牌", "filing", "announcement"],
+    "finance.macro": ["!GDP", "!CPI", "!LPR", "社融", "M2", "非农", "inflation", "interest rate", "利率"],
+    "finance.calendar": ["财报日历", "解禁", "分红", "earnings calendar", "IPO 日历"]
+  },
+  "academic": {
+    "academic.paper": ["!论文", "!文献", "期刊", "预印本", "paper", "preprint", "journal"],
+    "academic.author": ["学者", "researcher", "citation"]
+  },
+  "legal": {
+    "legal.statute": ["!法条", "法规", "!条例", "司法解释", "statute", "regulation"],
+    "legal.case": ["!判例", "判例法", "court case", "precedent"]
+  },
+  "health": {
+    "health.drug": ["!说明书", "!剂量", "!适应证", "药品", "drug label", "dosage"],
+    "health.guideline": ["!诊疗指南", "临床指南", "guideline", "clinical"]
+  },
+  "code": {
+    "code.repo": ["!开源项目", "仓库地址", "repository", "github repo"],
+    "code.doc": ["API 文档", "SDK 文档", "api docs", "api reference", "接口文档"]
+  },
+  "security": {
+    "security.cve": ["!CVE", "漏洞编号", "CVSS", "vulnerability", "patch"],
+    "security.threat": ["威胁情报", "malware", "ransomware"]
+  },
+  "ip": {
+    "ip.patent": ["!专利", "!申请号", "权利要求", "patent"],
+    "ip.trademark": ["!商标", "注册号", "trademark"]
+  },
+  "business": {
+    "business.company": ["!工商信息", "股权结构", "子公司", "!company profile", "shareholder"],
+    "business.commerce": ["!招投标", "中标", "!采购公告", "tender", "procurement"]
+  },
+  "travel": {
+    "travel.flight": ["!航班", "!机票", "机场", "flight", "airport"],
+    "travel.hotel": ["!酒店", "住宿", "hotel"],
+    "travel.poi": ["!景点", "!门票", "attraction", "ticket"]
+  },
+  "resource": {
+    "resource.download": ["!数据集", "资源下载", "dataset download"]
+  },
+  "social_media": {
+    "social_media.post": ["!微博热搜", "!小红书", "!抖音", "知乎回答", "twitter", "reddit", "forum"]
+  },
+  "film": {
+    "film.title": ["!票房", "电影", "movie", "box office", "剧集"]
+  },
+  "gaming": {
+    "gaming.title": ["!版本更新", "!patch notes", "game update"]
+  },
+  "energy": {
+    "energy.market": ["!油价", "!电价", "煤炭价格", "oil price", "power price"]
+  },
+  "environment": {
+    "environment.air": ["!空气质量", "!AQI", "排放", "emission"]
+  },
+  "agriculture": {
+    "agriculture.price": ["!粮价", "!农产品", "crop price"]
+  }
+}

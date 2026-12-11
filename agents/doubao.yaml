@@ -1,0 +1,7 @@
+interface:
+  display_name: "检索取证·天花板版"
+  short_description: "带口径对质、反证三行与空白登记的检索取证技能"
+  default_prompt: "使用 $anysearch-ceiling 帮我查……，要带口径、反证和没查到"
+
+policy:
+  allow_implicit_invocation: true

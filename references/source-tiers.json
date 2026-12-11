@@ -1,0 +1,25 @@
+{
+  "_note": "来源分级规则。official 为权威一手来源，institution 为机构/学术来源，media 为媒体，social 为 UGC。域名按后缀或完整域名匹配。",
+  "official_suffixes": [".gov.cn", ".gov", ".edu.cn", ".edu", ".mil", ".mil.cn"],
+  "official_domains": [
+    "anysearch.com", "www.anysearch.com", "nlc.cn", "wenjin.nlc.cn", "read.nlc.cn",
+    "library.sh.cn", "gzlib.org.cn", "sse.com.cn", "szse.cn", "pbc.gov.cn",
+    "stats.gov.cn", "mof.gov.cn", "nhc.gov.cn", "samr.gov.cn", "csrc.gov.cn"
+  ],
+  "institution_suffixes": [".org", ".org.cn", ".ac.cn", ".ac.uk", ".int"],
+  "institution_domains": [
+    "github.com", "arxiv.org", "doi.org", "nature.com", "science.org", "ieee.org",
+    "acm.org", "who.int", "worldbank.org", "imf.org", "oecd.org", "un.org"
+  ],
+  "media_domains": [
+    "xinhuanet.com", "news.cn", "people.com.cn", "cctv.com", "chinadaily.com.cn",
+    "thepaper.cn", "caixin.com", "yicai.com", "36kr.com", "sina.com.cn", "sina.cn",
+    "163.com", "qq.com", "sohu.com", "reuters.com", "bloomberg.com", "ft.com",
+    "nytimes.com", "wsj.com", "bbc.co.uk", "techcrunch.com", "theverge.com"
+  ],
+  "social_domains": [
+    "mp.weixin.qq.com", "weixin.qq.com", "zhihu.com", "weibo.com", "xiaohongshu.com",
+    "douyin.com", "bilibili.com", "tieba.baidu.com", "twitter.com", "x.com",
+    "reddit.com", "medium.com", "facebook.com", "linkedin.com", "youtube.com"
+  ]
+}
